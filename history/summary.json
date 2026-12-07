@@ -24,15 +24,15 @@
     "url": "https://app.katana.network",
     "icon": "https://icons.duckduckgo.com/ip3/app.katana.network.ico",
     "slug": "katana-app",
-    "status": "down",
+    "status": "up",
     "uptime": "99.48%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.44%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.36%",
-    "time": 827,
-    "timeDay": 581,
-    "timeWeek": 679,
+    "time": 826,
+    "timeDay": 572,
+    "timeWeek": 677,
     "timeMonth": 718,
     "timeYear": 835,
     "dailyMinutesDown": {
@@ -57,7 +57,7 @@
       "2026-10-07": 21,
       "2026-10-12": 61,
       "2026-10-13": 19,
-      "2026-12-07": 0
+      "2026-12-07": 8
     }
   },
   {
