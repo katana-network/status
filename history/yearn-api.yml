@@ -1,7 +1,7 @@
 url: https://kong.yearn.farm/api/gql
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-08T05:46:23.957Z
+status: up
+code: 200
+responseTime: 505
+lastUpdated: 2026-12-08T05:53:09.331Z
 startTime: 2026-02-20T12:15:21.653Z
 generator: Upptime <https://github.com/upptime/upptime>
