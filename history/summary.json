@@ -176,20 +176,20 @@
     "url": "https://kong.yearn.farm/api/gql",
     "icon": "https://icons.duckduckgo.com/ip3/kong.yearn.farm.ico",
     "slug": "yearn-api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.53%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.99%",
     "time": 332,
-    "timeDay": 325,
-    "timeWeek": 321,
+    "timeDay": 332,
+    "timeWeek": 322,
     "timeMonth": 302,
     "timeYear": 332,
     "dailyMinutesDown": {
       "2026-03-26": 27,
-      "2026-12-08": 1
+      "2026-12-08": 7
     }
   },
   {
