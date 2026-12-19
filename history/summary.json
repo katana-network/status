@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 185,
     "timeDay": 140,
-    "timeWeek": 143,
+    "timeWeek": 142,
     "timeMonth": 157,
     "timeYear": 183,
     "dailyMinutesDown": {
@@ -32,8 +32,8 @@
     "uptimeYear": "99.36%",
     "time": 807,
     "timeDay": 546,
-    "timeWeek": 563,
-    "timeMonth": 672,
+    "timeWeek": 558,
+    "timeMonth": 671,
     "timeYear": 816,
     "dailyMinutesDown": {
       "2026-08-18": 163,
@@ -72,7 +72,7 @@
     "uptimeYear": "99.96%",
     "time": 406,
     "timeDay": 509,
-    "timeWeek": 382,
+    "timeWeek": 383,
     "timeMonth": 389,
     "timeYear": 408,
     "dailyMinutesDown": {
@@ -123,8 +123,8 @@
     "uptimeYear": "100.00%",
     "time": 327,
     "timeDay": 355,
-    "timeWeek": 314,
-    "timeMonth": 324,
+    "timeWeek": 312,
+    "timeMonth": 323,
     "timeYear": 327,
     "dailyMinutesDown": {}
   },
@@ -166,7 +166,7 @@
     "uptimeYear": "100.00%",
     "time": 215,
     "timeDay": 208,
-    "timeWeek": 202,
+    "timeWeek": 201,
     "timeMonth": 190,
     "timeYear": 214,
     "dailyMinutesDown": {}
@@ -204,7 +204,7 @@
     "uptimeYear": "99.38%",
     "time": 603,
     "timeDay": 437,
-    "timeWeek": 425,
+    "timeWeek": 423,
     "timeMonth": 425,
     "timeYear": 603,
     "dailyMinutesDown": {
@@ -240,16 +240,16 @@
     "url": "https://api.coingecko.com/api/v3/ping",
     "icon": "https://icons.duckduckgo.com/ip3/api.coingecko.com.ico",
     "slug": "coingecko-api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "98.91%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.93%",
     "uptimeYear": "99.97%",
     "time": 159,
-    "timeDay": 154,
-    "timeWeek": 136,
-    "timeMonth": 163,
+    "timeDay": 157,
+    "timeWeek": 137,
+    "timeMonth": 164,
     "timeYear": 159,
     "dailyMinutesDown": {
       "2026-02-20": 22,
@@ -257,7 +257,7 @@
       "2026-09-23": 41,
       "2026-09-22": 4,
       "2026-11-26": 13,
-      "2026-12-19": 2
+      "2026-12-19": 16
     }
   },
   {
@@ -378,7 +378,7 @@
     "uptimeYear": "99.97%",
     "time": 162,
     "timeDay": 88,
-    "timeWeek": 98,
+    "timeWeek": 97,
     "timeMonth": 116,
     "timeYear": 162,
     "dailyMinutesDown": {
