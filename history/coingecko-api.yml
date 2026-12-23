@@ -1,7 +1,7 @@
 url: https://api.coingecko.com/api/v3/ping
 status: up
 code: 200
-responseTime: 103
-lastUpdated: 2026-12-23T06:17:38.026Z
+responseTime: 80
+lastUpdated: 2026-12-23T07:11:22.918Z
 startTime: 2026-02-20T12:15:27.678Z
 generator: Upptime <https://github.com/upptime/upptime>
