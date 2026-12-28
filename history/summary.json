@@ -393,9 +393,9 @@
     "slug": "katanascan-explorer",
     "status": "down",
     "uptime": "78.18%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.82%",
+    "uptimeDay": "97.91%",
+    "uptimeWeek": "99.70%",
+    "uptimeMonth": "99.76%",
     "uptimeYear": "78.18%",
     "time": 331,
     "timeDay": 549,
@@ -481,7 +481,8 @@
       "2026-12-03": 43,
       "2026-12-10": 13,
       "2026-12-11": 21,
-      "2026-12-27": 3
+      "2026-12-28": 14,
+      "2026-12-27": 16
     }
   }
 ]
