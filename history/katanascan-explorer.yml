@@ -1,7 +1,7 @@
 url: https://katanascan-liveness-probe.polygon-technology.workers.dev
 status: down
 code: 503
-responseTime: 8068
-lastUpdated: 2026-12-30T05:11:31.939Z
+responseTime: 5724
+lastUpdated: 2026-12-30T06:18:02.489Z
 startTime: 2026-02-20T12:15:36.982Z
 generator: Upptime <https://github.com/upptime/upptime>
