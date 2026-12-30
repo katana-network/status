@@ -33,7 +33,7 @@
     "time": 827,
     "timeDay": 1386,
     "timeWeek": 1303,
-    "timeMonth": 794,
+    "timeMonth": 795,
     "timeYear": 838,
     "dailyMinutesDown": {
       "2026-08-18": 163,
@@ -73,7 +73,7 @@
     "time": 414,
     "timeDay": 451,
     "timeWeek": 472,
-    "timeMonth": 427,
+    "timeMonth": 428,
     "timeYear": 417,
     "dailyMinutesDown": {
       "2026-03-18": 27,
@@ -124,7 +124,7 @@
     "time": 337,
     "timeDay": 369,
     "timeWeek": 368,
-    "timeMonth": 346,
+    "timeMonth": 345,
     "timeYear": 337,
     "dailyMinutesDown": {}
   },
@@ -391,15 +391,15 @@
     "url": "https://katanascan-liveness-probe.polygon-technology.workers.dev",
     "icon": "https://icons.duckduckgo.com/ip3/katanascan-liveness-probe.polygon-technology.workers.dev.ico",
     "slug": "katanascan-explorer",
-    "status": "down",
-    "uptime": "78.27%",
-    "uptimeDay": "85.19%",
-    "uptimeWeek": "96.40%",
-    "uptimeMonth": "99.00%",
-    "uptimeYear": "78.27%",
+    "status": "up",
+    "uptime": "78.26%",
+    "uptimeDay": "82.97%",
+    "uptimeWeek": "96.08%",
+    "uptimeMonth": "98.93%",
+    "uptimeYear": "78.26%",
     "time": 357,
-    "timeDay": 2291,
-    "timeWeek": 718,
+    "timeDay": 2220,
+    "timeWeek": 715,
     "timeMonth": 400,
     "timeYear": 357,
     "dailyMinutesDown": {
@@ -483,7 +483,7 @@
       "2026-12-11": 21,
       "2026-12-28": 134,
       "2026-12-27": 16,
-      "2026-12-30": 213
+      "2026-12-30": 245
     }
   }
 ]
